@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default Material Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Professional Wedding Theme Colors -->
+    <color name="primary_dark">#2C3E50</color>          <!-- Deep Navy Blue -->
+    <color name="primary_medium">#34495E</color>        <!-- Slate Grey -->
+    <color name="primary_light">#ECF0F1</color>         <!-- Light Grey -->
+
+    <!-- Accent Colors -->
+    <color name="accent_gold">#D4AF37</color>           <!-- Elegant Gold -->
+    <color name="accent_rose">#B76E79</color>           <!-- Dusty Rose -->
+    <color name="accent_sage">#9CAF88</color>           <!-- Sage Green -->
+
+    <!-- Background Colors -->
+    <color name="bg_primary">#FAFAFA</color>            <!-- Off White -->
+    <color name="bg_secondary">#F5F5F5</color>          <!-- Light Grey -->
+    <color name="bg_card">#FAF3F3</color>               <!-- Pure White -->
+    <color name="bg_overlay">#1A1A1A</color>            <!-- Dark Overlay -->
+
+    <!-- Component Colors -->
+    <color name="card_border">#E0E0E0</color>           <!-- Card Border -->
+    <color name="heading">#2C3E50</color>               <!-- Text Heading -->
+    <color name="text_primary">#2C3E50</color>          <!-- Primary Text -->
+    <color name="text_secondary">#7F8C8D</color>        <!-- Secondary Text -->
+    <color name="text_hint">#BDC3C7</color>             <!-- Hint Text -->
+
+    <!-- Button Colors -->
+    <color name="button_primary">#2C3E50</color>        <!-- Primary Button -->
+    <color name="button_primary_disabled">#95A5A6</color> <!-- Disabled Button -->
+    <color name="button_text">#FFFFFF</color>           <!-- Button Text -->
+    <color name="button_text_disabled">#FFFFFF</color>  <!-- Disabled Button Text -->
+
+    <!-- Input Field Colors -->
+    <color name="input_focused">#2C3E50</color>         <!-- Focused Input Border -->
+    <color name="input_unfocused">#BDC3C7</color>       <!-- Unfocused Input Border -->
+    <color name="cursor_color">#D4AF37</color>          <!-- Cursor Color -->
+
+    <!-- Status Colors -->
+    <color name="success">#27AE60</color>               <!-- Success Green -->
+    <color name="warning">#F39C12</color>               <!-- Warning Orange -->
+    <color name="error">#E74C3C</color>                 <!-- Error Red -->
+    <color name="info">#3498DB</color>                  <!-- Info Blue -->
+
+    <!-- Wedding Specific Colors -->
+    <color name="accent">#D4AF37</color>                <!-- Main Accent (Gold) -->
+    <color name="romantic_blush">#F8E8E8</color>        <!-- Soft Blush -->
+    <color name="elegant_cream">#FFF8E7</color>         <!-- Cream -->
+    <color name="sage_mist">#E8F5E8</color>             <!-- Light Sage -->
+
+    <!-- Legacy Support (keeping existing color names) -->
+    <color name="cursor_pink">#D4AF37</color>           <!-- Now Gold -->
+
+
+
+    <!-- Budget Category Colors -->
+    <color name="category_head">#CEC5FF</color>
+    <color name="category_venue">#6B73FF</color>
+    <color name="category_catering">#FF6B6B</color>
+    <color name="category_photography">#4ECDC4</color>
+    <color name="category_decoration">#FFE66D</color>
+    <color name="category_music">#95E1D3</color>
+    <color name="category_other">#B2A4FF</color>
+
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "616850760198",
+    "firebase_url": "https://vivahsutra-1144-default-rtdb.firebaseio.com",
+    "project_id": "vivahsutra-1144",
+    "storage_bucket": "vivahsutra-1144.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616850760198:android:70a6474732b43b2a175987",
+        "android_client_info": {
+          "package_name": "com.harshdeep.vivahsutra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "616850760198-93qpmd8jo44nrg4e33h94paomtftq35u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.harshdeep.vivahsutra",
+            "certificate_hash": "7e325d4943ad88d02dcdf0a133c0eb911fb09b63"
+          }
+        },
+        {
+          "client_id": "616850760198-j30b63mtgrc3jig7nblb3kiguo2k8sap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBft-i5r9NCzRNK5GCRfPsoKAL68F-Pjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "616850760198-j30b63mtgrc3jig7nblb3kiguo2k8sap.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
